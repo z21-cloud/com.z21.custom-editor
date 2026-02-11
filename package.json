@@ -1,0 +1,10 @@
+{
+  "name": "com.z21.custom-editor",
+  "version": "1.0.0",
+  "displayName": "Z21 Colored Folders",
+  "description": "Custom icons for project folders",
+  "unity": "2021.3",
+  "author": {
+    "name": "z21"
+  }
+}
